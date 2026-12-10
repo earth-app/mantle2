@@ -110,7 +110,7 @@ jobs:
           fi
       - name: Add Unit Coverage as PR Comment
         if: github.event_name == 'pull_request'
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4.0.0
         with:
           header: unit-coverage
           recreate: true
@@ -221,7 +221,7 @@ jobs:
           echo '```' >> $GITHUB_STEP_SUMMARY
       - name: Add Integration Coverage as PR Comment
         if: github.event_name == 'pull_request'
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4.0.0
         with:
           header: integration-coverage
           recreate: true
