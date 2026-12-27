@@ -23,7 +23,7 @@
 		}
 	},
 	"require-dev": {
-		"drush/drush": "^13.7",
+		"drush/drush": "^15.0",
 		"phpunit/phpunit": "^11.5",
 		"drupal/core-dev": "^11.3",
 		"phpstan/phpstan": "^2.2",
